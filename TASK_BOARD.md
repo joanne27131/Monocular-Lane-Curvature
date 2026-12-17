@@ -4,7 +4,7 @@
 
 ## 2026-12-16 至 17 日遠端標點修正
 
-**先由 Owner [覆核 I04 四圖](outputs/phase_02/review/P02-F01_I04_COMPARE_2026-12-17.html)。** [首版覆核](outputs/phase_02/review/P02-F01_HUMAN_20261216034328520.md)要求四圖補遠端，圖 2 限左線。I04 保留全部 157 點與兩處指定連線，新增 171 點。首版與 I03 均保留。[本輪摘要](outputs/PROJECT_MANAGEMENT_REPORT_2026-12-17_P2.md)
+**Phase 2 已結案。** [I04 逐圖覆核](outputs/phase_02/review/P02-F01_HUMAN_I04_20261217035612427.md)及 [R06 技術驗收](outputs/phase_02/P02-R06_REVIEW_2026-12-17.md)完成後，Project Owner 已批准 P2-G03。詳見[結案紀錄](outputs/PROJECT_MANAGEMENT_REPORT_2026-12-17_P2_CLOSURE.md)。Phase 3 未授權，未派工。
 
 | 任務 | 負責 | 簽收與交付 | 依賴及驗收條件 |
 |---|---|---|---|
@@ -14,6 +14,8 @@
 | `P02-I04` | 執行 | 執行 2026-12-17 已簽收並交付，`READY_FOR_REVIEW`。[修訂報告及四圖索引](outputs/phase_02/revisions/P02-I04/P02-I04_REPORT_2026-12-16.md) · [版本及像素驗證](outputs/phase_02/revisions/P02-I04/validation/revision_verification.json) | 依 V02 及 R04 意見修正 I03，僅改新增點，交付獨立版本 `outputs/phase_02/revisions/P02-I04/`、證據及前後差異。 |
 | `P02-V03` | Review 視覺核對 | 2026-12-17 已交付[視覺複核](outputs/phase_02/P02-V03_VISUAL_2026-12-17.md) | 已核對圖 1、4 修訂與圖 2、3 版本。圖 4 的缺口需配合[細線放大圖](outputs/phase_02/revisions/P02-I04/validation/pixel_detail.png)判讀。 |
 | `P02-R05` | Review | Review 2026-12-17 已簽收並交付 [I04 局部修正獨立複驗](outputs/phase_02/P02-R05_REVIEW_2026-12-17.md) | 核對修正版、保留項、V03 與 R04 要求，裁定覆核狀態與後續。 |
+| `P02-R06` | Review | Review 2026-12-17 已簽收並交付 [I04 真人覆核與 Phase 2 技術驗收](outputs/phase_02/P02-R06_REVIEW_2026-12-17.md) | 依 D-007、P02-R05 及 [I04 真人紀錄](outputs/phase_02/review/P02-F01_HUMAN_I04_20261217035612427.md)逐圖比對版本，判定 P02-F01 能否結案、Phase 2 整體技術驗收及限制。 |
+| `P2-G03` | Project Owner | 2026-12-17 已批准最終驗收 | [D-008](DECISIONS.md) 採納[驗收提案](outputs/PROJECT_MANAGEMENT_REPORT_2026-12-17_P2_I04.md)，範圍限 D-007 的工具、測試及 I04 原圖標註。 |
 
 ## 2026-12-14 調度紀錄
 
@@ -23,7 +25,7 @@
 |---|---|---|---|
 | `P02-D01` | 執行 | 執行 2026-12-14 已簽收並交付，設計文件 READY_FOR_REVIEW。[設計提案](outputs/phase_02/P02-D01_DESIGN_2026-12-14.md) | 依 D-006 提出四張原圖的 2D 標註設計、資料格式、介面、回讀疊圖、例外與測試容差，交付 `outputs/phase_02/P02-D01_DESIGN_2026-12-14.md`。 |
 | `P02-R01` | Review | Review 2026-12-14 已簽收並交付 [獨立設計審查](outputs/phase_02/P02-R01_REVIEW_2026-12-14.md) | 獨立檢查原圖座標可逆性、身分、遮擋、有效性、資料保留及測試設計，列明風險與判定，交付 `outputs/phase_02/P02-R01_REVIEW_2026-12-14.md`。 |
-| `P2-G02` | 使用者 | 2026-12-14 已批准實作 | [提案與驗收條件](outputs/PROJECT_MANAGEMENT_REPORT_2026-12-14_A.md)。最終驗收待決。 |
+| `P2-G02` | 使用者 | 2026-12-14 已批准實作 | [提案與驗收條件](outputs/PROJECT_MANAGEMENT_REPORT_2026-12-14_A.md)。最終驗收另見 P2-G03。 |
 | `P02-I01` | 執行 | 執行 2026-12-14 已簽收並交付，READY_FOR_REVIEW。[開發報告與證據](outputs/phase_02/PHASE_02_REPORT.md) | 原圖 2D 標註工具、存取及回讀疊圖、四張原圖標註、F01/F02 與完整測試證據，交 `outputs/phase_02/PHASE_02_REPORT.md`。 |
 | `P02-R02` | Review | Review 2026-12-14 已簽收並交付 [Phase 2 獨立驗收](outputs/phase_02/PHASE_02_REVIEW.md) | 獨立驗證程式、測試、四份 JSON、疊圖、F01/F02 及原始輸入雜湊。併同 P02-V01 視覺核對判定，提交 `outputs/phase_02/PHASE_02_REVIEW.md`。 |
 | `P02-V01` | Review 視覺核對 | 2026-12-14 已簽收及交付[四圖核對](outputs/phase_02/P02-V01_VISUAL_2026-12-14.md) | 已核對 4 份原圖、疊圖及 JSON，附影像身分、覆蓋限制及人工建議複核位置，交 P02-R02。 |
@@ -71,7 +73,7 @@ Phase 1 重評限文件補證與證據核對。後續設計授權以 D-006 為�
 | `P01-004` | Theory 定義、執行驗證 | `OPEN` | Medium。兩個正深度方向同投影到 `(890,360) px`，目前 API 回傳單一射線和 `ok`，殘差 `6.87e-10 px`。根因是前向模型可非單射，像素殘差無法判定分支唯一性。Theory 提案定義支援模型及唯一逆解有效域，執行依核定方案處理域外或歧義並以此反例、候選模型及既有案例執行回歸。[數值證據](outputs/phase_01/validation/inverse_ambiguity_2026-12-13.json) |
 | `P01-R01` | Review | `WAITING_FOR_EVIDENCE` | `P01-001` 補證後重驗 1B。依實景用途核對 `P01-002`、`P01-003`，並核對 `P01-004` 的支援域與回歸證據。以 Review 的複審更新判定與問題狀態。[正式審查](outputs/phase_01/PHASE_01_REVIEW.md) |
 | `P2-G01` | 使用者 | 方案 A 已批准 | [D-006](DECISIONS.md) 僅限四張原始 JPEG 的 2D 車道標註設計及審查。 |
-| `P02-F01` | Owner → Manager → Review | `WAITING_FOR_EVIDENCE` | 依 [R05](outputs/phase_02/P02-R05_REVIEW_2026-12-17.md)，逐圖確認 I04 的線別、中心、缺口及覆蓋，匯出紀錄。Manager 核對四組版本，Review 複驗並判定是否結案。仍有修正則交執行另存新版。 |
+| `P02-F01` | Review | `CLOSED` | [I04 逐圖覆核](outputs/phase_02/review/P02-F01_HUMAN_I04_20261217035612427.md)與受檢版本相符。2026-12-17 [P02-R06](outputs/phase_02/P02-R06_REVIEW_2026-12-17.md)複驗結案。 |
 | `P02-F02` | Review | `CLOSED` | [P02-R02](outputs/phase_02/PHASE_02_REVIEW.md) 通過並結案。11 組無效資料、版本及寫入失敗、過期疊圖已複驗。 |
 | `P02-F03` | Review | `CLOSED` | Medium。[P02-R03](outputs/phase_02/P02-R03_REVIEW_2026-12-14.md) 複驗留白、裁出標記及圖內編輯與復原通過。 |
 | `P02-F04` | Review | `CLOSED` | Low。[P02-R03](outputs/phase_02/P02-R03_REVIEW_2026-12-14.md) 複驗依賴宣告及 Tk、CLI 通過。 |
@@ -102,6 +104,10 @@ Phase 1 重評限文件補證與證據核對。後續設計授權以 D-006 為�
 | `P2-G01` | 已選方案 A | Project Owner 2026-12-14 | [D-006](DECISIONS.md) |
 
 ## 交接紀錄
+
+- 2026-12-17 Project Owner 對 P2-G03 回覆「Approve」。Manager 登錄 D-008，結案時再次比對 20 項雜湊均相符。Phase 1B 另依 [OIL](OIL.md) 追蹤。
+
+- 2026-12-17 Manager 收到 I04 四圖覆核，核對 20 筆雜湊並保留下載原檔。Review 已完成 P02-R06，轉交 P2-G03。當時尚待最終批准，後續決定見 D-008。
 
 - 2026-12-17 執行交付 I04，Review 視覺分工交付 V03，主責 Review 已交付 R05。Manager 已備妥[含細線放大圖的對照表](outputs/phase_02/review/P02-F01_I04_COMPARE_2026-12-17.html)。待 Owner 逐圖確認，Phase 2 最終批准及 Phase 3 啟動另議。
 

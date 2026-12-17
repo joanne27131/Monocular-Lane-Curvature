@@ -2,15 +2,7 @@
 
 更新日期 2026-12-17（Asia/Taipei） · Manager 維護 · [任務與簽收](TASK_BOARD.md) · [風險](RISK_REGISTER.md) · [決策](DECISIONS.md)
 
-**合計 5 項未結，High 3 項、Medium 2 項。** Phase 1 維持 4 項。Phase 2 軟體已由 [P02-R03](outputs/phase_02/P02-R03_REVIEW_2026-12-14.md) 複驗通過。僅餘 P02-F01 待 I04 逐圖確認與複驗。
-
-## Phase 2 未結問題
-
-依[設計審查](outputs/phase_02/P02-R01_REVIEW_2026-12-14.md)與[實作驗收](outputs/phase_02/PHASE_02_REVIEW.md)追蹤。
-
-| ID | 嚴重度 | 狀態 | 問題與影響 | 主責及下一步 | 交 Review 複驗的證據 |
-|---|---|---|---|---|---|
-| P02-F01 | Medium | `WAITING_FOR_EVIDENCE` | [首版覆核](outputs/phase_02/review/P02-F01_HUMAN_20261216034328520.md)要求補遠端，圖 2 限左線。I04 已補點，保留圖 2 右及圖 4 左暗痕連線。 | Owner 使用[修訂對照表](outputs/phase_02/review/P02-F01_I04_COMPARE_2026-12-17.html)，含圖 1、4 細線放大圖。 | 依 [R05](outputs/phase_02/P02-R05_REVIEW_2026-12-17.md)，Manager 核對匯出的四圖結果及版本，交 Review 判定線別、中心、可見區間和缺口是否可接受。 |
+**合計 4 項未結，High 3 項、Medium 1 項。** 均為 Phase 1 的 P01-001 至 P01-004。Phase 2 的四項 Finding 已結案，Owner 已依 [D-008](DECISIONS.md) 批准 Phase 2 最終驗收。
 
 ## Phase 1 未結問題
 
@@ -33,6 +25,8 @@
 | P01-004 | 先定義支援模型、唯一逆解域、域外與歧義回報方式。API 變更須另行批准。 | 提交唯一性依據及現有候選模型、歧義反例與域外案例的回歸結果。 |
 
 ## 已結案紀錄
+
+- 2026-12-17 P02-F01（Medium）由 [P02-R06](outputs/phase_02/P02-R06_REVIEW_2026-12-17.md) 複驗 `PASS／CLOSED`。[首版](outputs/phase_02/review/P02-F01_HUMAN_20261216034328520.md)要求補遠端，圖 2 限左線。[I04 局部修正](outputs/phase_02/P02-R05_REVIEW_2026-12-17.md)通過後，[Owner 四圖覆核](outputs/phase_02/review/P02-F01_HUMAN_I04_20261217035612427.md)均選保留補標版。20/20 筆版本雜湊相符，限可見標線之 2D 描線。
 
 - 2026-12-14 P02-F03（Medium）經 [P02-R03](outputs/phase_02/P02-R03_REVIEW_2026-12-14.md) `PASS／CLOSED`。原版可重現留白誤改點位，修正版拒絕圖外及裁出標記的操作，不改文件或復原紀錄，圖內編輯仍可復原。
 - 2026-12-14 P02-F04（Low）經 [P02-R03](outputs/phase_02/P02-R03_REVIEW_2026-12-14.md) `PASS／CLOSED`。Pillow 已明列，Tk 前提已說明，7 項宣告依賴與 CLI、GUI 已於 adas-test 核實。[修正交付](outputs/phase_02/P02-I02_FIX_2026-12-14.md)

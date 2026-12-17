@@ -27,6 +27,7 @@
 | R10 中，時序資料 | [Phase 8](ROADMAP.md) 需時間序列和 ego-motion。現有四張靜態影像無法驗證動態響應。 | Manager 保留資料前置條件，待同步資料與驗收設計齊備再提請批准。 |
 | R11 中，跨對話交接 | 同名角色或研究題號與風險編號重疊，可能造成誤派。對話存在、訊息送達也無法證明已接手。 | Manager 以工作目錄、角色及任務 ID 核對收件對象。分開記錄通知、簽收及交付。直接通知不可用時依[任務板](TASK_BOARD.md)交接。 |
 | R12 高，標註依賴標定 | 若保存縮圖或去畸變座標，或依反解失敗刪除原圖標點，可能造成資料遺失及重工。 | D-007 批准原圖標註。執行保存原圖識別、原圖像素，分開標註與射線有效性，Review 複驗回讀疊圖、座標轉換及版本。 |
-| R13 中，車道標註覆蓋 | [首版覆核](outputs/phase_02/review/P02-F01_HUMAN_20261216034328520.md)確認遠端缺點。I04 的圖 4 右線於 v=895 已分段，但點圈重疊會遮住缺口。更遠處亮紋的歸屬仍不確定。 | [V03](outputs/phase_02/P02-V03_VISUAL_2026-12-17.md)確認圖 1 錐底缺口與圖 4 分段。Owner 搭配[細線放大圖](outputs/phase_02/revisions/P02-I04/validation/pixel_detail.png)判讀遠端可用範圍，Review 核對簽認版本。未取樣處不得外推。 |
+| R13 中，車道標註覆蓋 | [I04 逐圖覆核](outputs/phase_02/review/P02-F01_HUMAN_I04_20261217035612427.md)確認四圖均保留補標版。遠端低對比區的標線歸屬仍有限制，點圈可能遮住短缺口。 | 參照 [V03](outputs/phase_02/P02-V03_VISUAL_2026-12-17.md) 與[細線放大圖](outputs/phase_02/revisions/P02-I04/validation/pixel_detail.png)核對，僅使用可見段，不跨缺口外推。 |
+| R14 中，標註版本選擇 | [CLI](src/annotate_lanes.py) 預設指向首版。直接使用預設值會讀到 157 點，與本次覆核的 328 點不符。 | 執行及 Review 讀取 I04 時指定 `--output outputs/phase_02/revisions/P02-I04`。核對[受檢版本](outputs/phase_02/review/P02-F01_HUMAN_I04_20261217035612427.md)的 SHA-256 與四圖狀態，保留舊版供追溯。 |
 
 補證、需求範圍改變或複審時，Manager 更新影響、責任及證據。Review 的 Finding 依複驗報告關閉，使用者批准另記於決策文件。

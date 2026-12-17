@@ -8,7 +8,7 @@ before implementing each subsequent phase.
 - **1A 研究可用性**涵蓋已核准的合成幾何測試及受限的 Baseline 使用。現有參數作研究假設，須揭露適用域、失敗點及不確定性。
 - **1B 實景標定精度**另查實際影像的像素映射、畸變處理、獨立幾何觀測和誤差。實景公制用途還需外參與操作區域驗證。1A 的結果不能用作 1B 的精度證據。
 
-兩項均屬 Phase 1。使用者接受 1A 限定研究用途的有條件驗收，1B 持續補證。依 [D-006、D-007](DECISIONS.md) 已批准 Phase 2 原圖 2D 標註設計、實作與驗證。最終驗收及 Phase 3 另行批准。詳見[進度表](PROJECT_STATUS.md)與 [OIL](OIL.md)。
+兩項均屬 Phase 1。使用者接受 1A 限定研究用途的有條件驗收，1B 持續補證。依 [D-006 至 D-008](DECISIONS.md)，Phase 2 原圖 2D 標註已通過最終驗收。Phase 3 尚未啟動，須另行批准。詳見[進度表](PROJECT_STATUS.md)與 [OIL](OIL.md)。
 
 | Phase | Task | Acceptance |
 |---|---|---|
