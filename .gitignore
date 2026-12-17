@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+config/camera_config.yaml
+outputs/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+build/
+.env
